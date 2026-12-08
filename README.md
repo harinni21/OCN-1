@@ -78,34 +78,3 @@ This \(a\) is for **660nm wavelength**.
 
 
 This \(a\) is for **950nm wavelength**.  
-8. Compare attenuation values for 660nm and 950nm.  
-
----
-
-## MEASUREMENT OF BENDING LOSSES
-1. Remove fiber from SFH450V (950nm) & SFH350V.  
-2. Insert 1m fiber between **SFH756V (660nm)** & **SFH350V**.  
-3. Bend fiber in a loop and measure amplitude of received signal.  
-4. Reduce loop diameter gradually to ~2 cm (not less than 1 cm).  
-5. Record output voltage readings.  
-6. Plot graph: **Received signal amplitude vs. Loop diameter**.  
-
----
-
-## TABULATION
-
-### Propagation Loss
-| Fiber Length | Input Amplitude (V) | Output Amplitude (V) |
-|--------------|----------------------|-----------------------|
-|              |                      |                       |
-
-### Bending Loss
-| Bending Diameter | Input Amplitude (V) | Output Amplitude (V) |
-|------------------|----------------------|-----------------------|
-|                  |                      |                       |
-
----
-
-## RESULT
-- Propagation loss and bending losses for **660nm** and **950nm** wavelengths were measured.  
-- Attenuation values compared and bending loss characteristics plotted.  
